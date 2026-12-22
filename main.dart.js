@@ -120010,7 +120010,7 @@ No(a){return"Operation failed (error code "+a+")."},
 gNp(){return"The operation failed. Please try again. (E-COMM)"},
 FK(a){return""+a+" schedule entries exceed the light\u2019s limit of 16 and were not sent. Remove some schedules."},
 gGm(){return"About"},
-gH1(){return"v0.8.22 \xb7 Winstar"},
+gH1(){return"v0.8.23 \xb7 Winstar"},
 gGs(){return"Data recovery: original backups"},
 Gr(a){return"Could not load the backup list: "+a+". Try again later."},
 gGO(){return"No backups."},
@@ -120420,7 +120420,7 @@ No(a){return"\u64cd\u4f5c\u306b\u5931\u6557\u3057\u307e\u3057\u305f\uff08\u30a8\
 gNp(){return"\u64cd\u4f5c\u306b\u5931\u6557\u3057\u307e\u3057\u305f\u3002\u3082\u3046\u4e00\u5ea6\u304a\u8a66\u3057\u304f\u3060\u3055\u3044\u3002\uff08E-COMM\uff09"},
 FK(a){return""+a+" \u4ef6\u306e\u30b9\u30b1\u30b8\u30e5\u30fc\u30eb\u304c\u7167\u660e\u306e\u4e0a\u9650\uff0816 \u4ef6\uff09\u3092\u8d85\u3048\u305f\u305f\u3081\u9001\u4fe1\u3055\u308c\u3066\u3044\u307e\u305b\u3093\u3002\u30b9\u30b1\u30b8\u30e5\u30fc\u30eb\u3092\u6e1b\u3089\u3057\u3066\u304f\u3060\u3055\u3044\u3002"},
 gGm(){return"\u3053\u306e\u30a2\u30d7\u30ea\u306b\u3064\u3044\u3066"},
-gH1(){return"v0.8.22\u30fb\u4e2d\u8f1d\u5149\u96fb"},
+gH1(){return"v0.8.23\u30fb\u4e2d\u8f1d\u5149\u96fb"},
 gGs(){return"\u30c7\u30fc\u30bf\u5fa9\u65e7\uff1a\u5143\u306e\u30d0\u30c3\u30af\u30a2\u30c3\u30d7"},
 Gr(a){return"\u30d0\u30c3\u30af\u30a2\u30c3\u30d7\u4e00\u89a7\u3092\u8aad\u307f\u8fbc\u3081\u307e\u305b\u3093\u3067\u3057\u305f\uff1a"+a+"\u3002\u3057\u3070\u3089\u304f\u3057\u3066\u304b\u3089\u3082\u3046\u4e00\u5ea6\u304a\u8a66\u3057\u304f\u3060\u3055\u3044\u3002"},
 gGO(){return"\u30d0\u30c3\u30af\u30a2\u30c3\u30d7\u306f\u3042\u308a\u307e\u305b\u3093\u3002"},
@@ -120830,7 +120830,7 @@ No(a){return"\u64cd\u4f5c\u5931\u6557\uff08\u932f\u8aa4\u4ee3\u78bc "+a+"\uff09\
 gNp(){return"\u64cd\u4f5c\u5931\u6557\uff0c\u8acb\u518d\u8a66\u4e00\u6b21\u3002\uff08E-COMM\uff09"},
 FK(a){return"\u6709 "+a+" \u7b46\u6392\u7a0b\u8d85\u904e\u71c8\u5177\u4e0a\u9650\uff0816 \u7b46\uff09\uff0c\u6c92\u6709\u4e0b\u767c\u3002\u8acb\u522a\u6e1b\u6392\u7a0b\u3002"},
 gGm(){return"\u95dc\u65bc"},
-gH1(){return"v0.8.22\u30fb\u4e2d\u8f1d\u5149\u96fb"},
+gH1(){return"v0.8.23\u30fb\u4e2d\u8f1d\u5149\u96fb"},
 gGs(){return"\u8cc7\u6599\u5fa9\u539f\uff1a\u539f\u59cb\u5099\u4efd"},
 Gr(a){return"\u5099\u4efd\u6e05\u55ae\u8b80\u53d6\u5931\u6557\uff1a"+a+"\u3002\u8acb\u7a0d\u5f8c\u518d\u8a66\u3002"},
 gGO(){return"\u6c92\u6709\u5099\u4efd\u3002"},
@@ -121240,7 +121240,7 @@ No(a){return"\u64cd\u4f5c\u5931\u6557\uff08\u932f\u8aa4\u4ee3\u78bc "+a+"\uff09\
 gNp(){return"\u64cd\u4f5c\u5931\u6557\uff0c\u8acb\u518d\u8a66\u4e00\u6b21\u3002\uff08E-COMM\uff09"},
 FK(a){return"\u6709 "+a+" \u7b46\u6392\u7a0b\u8d85\u904e\u71c8\u5177\u4e0a\u9650\uff0816 \u7b46\uff09\uff0c\u6c92\u6709\u4e0b\u767c\u3002\u8acb\u522a\u6e1b\u6392\u7a0b\u3002"},
 gGm(){return"\u95dc\u65bc"},
-gH1(){return"v0.8.22\u30fb\u4e2d\u8f1d\u5149\u96fb"},
+gH1(){return"v0.8.23\u30fb\u4e2d\u8f1d\u5149\u96fb"},
 gGs(){return"\u8cc7\u6599\u5fa9\u539f\uff1a\u539f\u59cb\u5099\u4efd"},
 Gr(a){return"\u5099\u4efd\u6e05\u55ae\u8b80\u53d6\u5931\u6557\uff1a"+a+"\u3002\u8acb\u7a0d\u5f8c\u518d\u8a66\u3002"},
 gGO(){return"\u6c92\u6709\u5099\u4efd\u3002"},
@@ -124381,9 +124381,9 @@ while(a4.q()){b7=a4.gL()
 c1=b7.r
 if(c1.length!==0)b2.push(new A.ae(b7.b,c1))}if(b5!=null){a4=A.b([],t.eG)
 for(b2=J.aU(b5),b7=J.bc(b6);b2.q();){c1=b2.gL()
-if(!b7.m(b6,c1.a))a4.push(c1)}b5=a4}b3=c0
-b1=b9}a.push("\u4e0a\u6b21\u7684\u8cc7\u6599\u5347\u7d1a\u6c92\u6709\u5b8c\u6210\uff0c\u5df2\u7528\u5099\u4efd\u91cd\u65b0\u5347\u7d1a")
-case 30:a4=t.h
+if(!b7.m(b6,c1.a))a4.push(c1)}b5=a4}a.push("\u4e0a\u6b21\u7684\u8cc7\u6599\u5347\u7d1a\u6c92\u6709\u5b8c\u6210\uff0c\u5df2\u7528\u5099\u4efd\u91cd\u65b0\u5347\u7d1a")
+b3=c0
+b1=b9}case 30:a4=t.h
 s=33
 return A.f(c.$1$2(o.b.gaVZ(),null,a4),$async$cJ)
 case 33:c2=f2
@@ -127031,7 +127031,7 @@ break}f=J.adA(g,"|")
 e=J.aP(f)===4?A.fN(J.b0(f,2),null):null
 d=J.aP(f)===4?A.fN(J.b0(f,3),null):null
 c1=!0
-if(e!=null)if(d!=null)c1=J.b0(f,0)!=="d"&&J.b0(f,0)!=="p"
+if(e!=null)if(d!=null)c1=J.b0(f,0)!=="d"&&J.b0(f,0)!=="p"||d<1||d>65535||e<0||e>65535||J.b0(f,1).length===0
 s=c1?9:10
 break
 case 9:s=!i?11:12
